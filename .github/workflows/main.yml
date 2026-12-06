@@ -1,0 +1,13 @@
+name: Aakash_first_workflow
+on:
+  push: 
+    branches: [main]
+
+jobs:
+  aakash_demo_jobs:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: aakash-steps
+        run: echo "Hello Aakash,Your gitub action run"
+        
